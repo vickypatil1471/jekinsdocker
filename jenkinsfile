@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        PROJECT_PATH = "D:/Vicky_73/exp2"
+        PROJECT_PATH = "D:\Vicky_73\exp2"
         IMAGE_NAME = "my-java-app"
         CONTAINER_NAME = "java-container"
     }
@@ -11,7 +11,7 @@ pipeline {
         stage('Build Java Application') {
             steps {
                 script {
-                    bat "javac HelloWorld.java"
+                    bat "javac %PROJECT_PATH%/HelloWorld.java"
                 }
             }
         }
