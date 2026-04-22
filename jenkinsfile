@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     environment {
-        PROJECT_PATH = "D:\Vicky_73\exp2"
-        IMAGE_NAME = "my-java-app"
-        CONTAINER_NAME = "java-container"
+        PROJECT_PATH="D:/Vicky_73/exp2"
+        IMAGE_NAME="my-java-app"
+        CONTAINER_NAME= "java-container"
     }
 
     stages {
